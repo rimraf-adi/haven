@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "dash>=4.0.0",
+    "lightweight-charts>=2.1",
     "numpy>=2.4.2",
     "pandas>=3.0.0",
     "plotly>=6.5.2",
