@@ -1,0 +1,14 @@
+[project]
+name = "finifin"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dash>=4.0.0",
+    "numpy>=2.4.2",
+    "pandas>=3.0.0",
+    "plotly>=6.5.2",
+    "pyarrow>=23.0.0",
+    "tqdm>=4.67.3",
+]
